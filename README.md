@@ -32,8 +32,6 @@
   <a href="https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci"><img src="https://img.shields.io/badge/🗄️_Dataset-Kaggle_Mirror-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Dataset Kaggle"></a>
 </p>
 
-> ⚠️ **Note for the Video button:** Replace `https://drive.google.com/your-video-link-here` in this README with your own recorded video link (Google Drive set to *Anyone with the link can view*, or YouTube *Unlisted*), and name the file `Practical_Exam_YourName_GRID.mp4` as per the exam instructions.
-
 ---
 
 ## 📑 Table of Contents
