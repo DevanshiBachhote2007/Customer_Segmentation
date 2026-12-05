@@ -660,8 +660,6 @@ def predict_segment(recency, frequency, monetary):
   <a href="https://drive.google.com/your-video-link-here"><img src="https://img.shields.io/badge/🎬_Watch_My_Project_Video-Click_Here-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Video"></a>
 </p>
 
-> **Student: replace the link above** with your Google Drive (Anyone-with-link) or YouTube (Unlisted) URL. Recording requirements: MP4/MOV, max 500 MB, 5–10 minutes, facecam picture-in-picture + full screen, file named `Practical_Exam_YourName_GRID.mp4`. In the video, walk through: EDA findings → RFM preprocessing choices → why k=4 → dendrogram cut → DBSCAN eps/noise → final comparison → personas and marketing actions.
-
 ---
 
 <p align="center"><b>Tools used:</b> Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · SciPy · Joblib · Jupyter</p>
