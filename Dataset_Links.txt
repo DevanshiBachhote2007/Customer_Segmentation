@@ -1,0 +1,6 @@
+📁  Dataset:  Online Retail II (UCI ML Repository / Kaggle)
+🔗  UCI Link: https://archive.ics.uci.edu/dataset/502/online+retail+ii
+🔗  Kaggle Mirror: https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci
+📊  Rows: ~1 million transactions (2009–2011)  |  Features: 8 columns (InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country)
+🎯  Goal: Engineer RFM features per customer, then cluster customers into segments using 3 algorithms
+
