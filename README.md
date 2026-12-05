@@ -24,7 +24,7 @@
   <a href="CustomerSegmentation_UnsupervisedLearning.ipynb"><img src="https://img.shields.io/badge/🐍_Python_File-Notebook-3776AB?style=for-the-badge" alt="Python Notebook"></a>
   <a href="Practical Exam - Set A.pdf"><img src="https://img.shields.io/badge/📄_Question_File-Exam_PDF-DB2777?style=for-the-badge" alt="Question PDF"></a>
   <a href="Unsupervised_Learning_Theory.pdf"><img src="https://img.shields.io/badge/📚_Theory_File-Theory_PDF-059669?style=for-the-badge" alt="Theory PDF"></a>
-  <a href="https://drive.google.com/your-video-link-here"><img src="https://img.shields.io/badge/🎬_Video_Explanation-Watch_Video-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Explanation"></a>
+  <a href="https://drive.google.com/file/d/11ueS6W2dNHjM9Di9I-5W2EbxonND0Aaj/view?usp=sharing"><img src="https://img.shields.io/badge/🎬_Video_Explanation-Watch_Video-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Explanation"></a>
 </p>
 
 <p align="center">
@@ -657,7 +657,7 @@ def predict_segment(recency, frequency, monetary):
 ## 20. Video Explanation
 
 <p align="center">
-  <a href="https://drive.google.com/your-video-link-here"><img src="https://img.shields.io/badge/🎬_Watch_My_Project_Video-Click_Here-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Video"></a>
+  <a href="https://drive.google.com/file/d/11ueS6W2dNHjM9Di9I-5W2EbxonND0Aaj/view?usp=sharing"><img src="https://img.shields.io/badge/🎬_Watch_My_Project_Video-Click_Here-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Video"></a>
 </p>
 
 ---
